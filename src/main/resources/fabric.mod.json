@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "slimeshot",
+  "version": "${version}",
+  "name": "Slime Shot",
+  "description": "Shoot realistic, slimy white slime that splashes on whatever it hits. The blob is made from your skin's pants.",
+  "authors": [
+    "You"
+  ],
+  "license": "MIT",
+  "icon": "assets/slimeshot/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.slimeshot.SlimeShot"
+    ],
+    "client": [
+      "com.slimeshot.client.SlimeShotClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "mixins": [
+    "slimeshot.mixins.json"
+  ]
+}
